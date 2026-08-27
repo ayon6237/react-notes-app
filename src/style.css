@@ -1,0 +1,280 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  min-height: 100vh;
+}
+
+/* Main App */
+
+.app {
+  width: 90%;
+  max-width: 1100px;
+  margin: 50px auto;
+}
+
+.app > h1 {
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 35px;
+  letter-spacing: 1px;
+}
+
+/* Form */
+
+.note-form {
+  width: 600px;
+  max-width: 100%;
+  margin: 0 auto 45px;
+
+  padding: 25px;
+
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 16px;
+
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+
+.note-input {
+  width: 100%;
+
+  padding: 14px 16px;
+
+  background: #0f172a;
+  color: #f8fafc;
+
+  border: 1px solid #475569;
+  border-radius: 9px;
+
+  font-size: 16px;
+  outline: none;
+
+  transition: 0.2s;
+}
+
+.note-input::placeholder {
+  color: #94a3b8;
+}
+
+.note-input:focus {
+  border-color: #818cf8;
+  box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.15);
+}
+
+/* Add Button */
+
+.add-btn {
+  padding: 14px;
+
+  border: none;
+  border-radius: 9px;
+
+  background: #6366f1;
+  color: white;
+
+  font-size: 16px;
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.add-btn:hover {
+  background: #818cf8;
+  transform: translateY(-2px);
+}
+
+/* Notes Container */
+
+.notes-container {
+  display: grid;
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(270px, 1fr)
+  );
+
+  gap: 22px;
+}
+
+/* Note Card */
+
+.note-card {
+  background: #1e293b;
+
+  border: 1px solid #334155;
+  border-radius: 16px;
+
+  padding: 22px;
+
+  min-height: 190px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+
+  display: flex;
+  flex-direction: column;
+
+  transition: 0.25s;
+}
+
+.note-card:hover {
+  transform: translateY(-6px);
+
+  border-color: #6366f1;
+
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.45);
+}
+
+/* Note Title */
+
+.note-card h2 {
+  font-size: 22px;
+  margin-bottom: 12px;
+
+  color: #f8fafc;
+
+  word-break: break-word;
+}
+
+/* Note Description */
+
+.note-card p {
+  color: #cbd5e1;
+
+  line-height: 1.6;
+
+  margin-bottom: 20px;
+
+  word-break: break-word;
+}
+
+/* Buttons Container */
+
+.note-actions {
+  margin-top: auto;
+
+  display: flex;
+  gap: 10px;
+}
+
+/* All Card Buttons */
+
+.note-actions button {
+  flex: 1;
+
+  padding: 9px 15px;
+
+  border: none;
+  border-radius: 8px;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+/* Delete */
+
+.note-actions button:first-child {
+  background: #3f1d2e;
+  color: #fb7185;
+}
+
+.note-actions button:first-child:hover {
+  background: #be123c;
+  color: white;
+}
+
+/* Edit */
+
+.note-actions button:last-child {
+  background: #252b52;
+  color: #a5b4fc;
+}
+
+.note-actions button:last-child:hover {
+  background: #4f46e5;
+  color: white;
+}
+
+/* Edit Mode Inputs */
+
+.note-card input {
+  width: 100%;
+
+  padding: 11px 13px;
+
+  margin-bottom: 12px;
+
+  background: #0f172a;
+  color: white;
+
+  border: 1px solid #475569;
+  border-radius: 8px;
+
+  outline: none;
+
+  font-size: 15px;
+}
+
+.note-card input:focus {
+  border-color: #818cf8;
+}
+
+/* Update Button */
+
+.note-card > button {
+  padding: 10px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #6366f1;
+  color: white;
+
+  font-weight: bold;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.note-card > button:hover {
+  background: #818cf8;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .app {
+    width: 94%;
+    margin: 30px auto;
+  }
+
+  .app > h1 {
+    font-size: 30px;
+  }
+
+  .note-form {
+    padding: 18px;
+  }
+
+  .notes-container {
+    grid-template-columns: 1fr;
+  }
+}
